@@ -29,3 +29,5 @@ vim.filetype.add({
     h = 'c',
   }
 })
+
+vim.o.winborder = "bold"
