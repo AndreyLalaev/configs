@@ -23,6 +23,11 @@ vim.api.nvim_create_user_command('E', function(opts)
   vim.cmd('Oil ' .. opts.args)
 end, { nargs = '*', desc = 'Open Oil file explorer' })
 
+vim.api.nvim_create_user_command('Format', function(opts)
+  require("conform").format()
+  vim.cmd('write')
+end, { })
+
 vim.filetype.add({
   extension = {
     rules = 'udevrules',
