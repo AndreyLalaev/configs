@@ -32,6 +32,7 @@ vim.filetype.add({
   extension = {
     rules = 'udevrules',
     h = 'c',
+    service = 'systemd',
   }
 })
 
