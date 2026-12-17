@@ -32,6 +32,8 @@ return {
     keys = {
       {"<C-f>", "<cmd>:FZF<cr>"},
       {"<C-g>", "<cmd>:RG<cr>"},
+      -- search the word under the cursor
+      {"<C-s>", function() vim.cmd("RG " .. vim.fn.expand("<cword>")) end},
     },
   },
   {
