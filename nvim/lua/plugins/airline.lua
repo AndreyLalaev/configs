@@ -30,7 +30,7 @@ return {
               mode = 4, -- Shows buffer name + buffer number
 
               max_length = function()
-                return vim.o.columns * 3 / 4
+                return vim.o.columns * 9 / 10
               end,
 
               buffers_color = {
