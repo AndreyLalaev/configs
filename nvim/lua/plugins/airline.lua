@@ -36,15 +36,15 @@ return {
               buffers_color = {
                 active = function(section)
                   if vim.bo.modified then
-                    local c = require('vscode.colors').get_colors()
-                    return {fg = "#000000", bg = c.vscDarkYellow}
+                    -- dark yellow like in vscode theme
+                    return {fg = "#000000", bg = "#FFD602"}
                   end
                   return 'lualine_a_normal'
                 end,
 
                 inactive = function(section)
-                  local c = require('vscode.colors').get_colors()
-                  return {c.vscGray}
+                  -- grey like in vscode theme
+                  return {"#808080"}
                 end,
               },
             }
